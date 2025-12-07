@@ -1,0 +1,23 @@
+{
+    "rate": 0.86,
+    "entries": [
+        {
+            "date": "2025-11-25 (Tuesday)",
+            "time": "17:30:05 \u2600\ufe0f Dzie\u0144",
+            "amount": 3600.0,
+            "color": "#2E8B57"
+        },
+        {
+            "date": "2025-11-25 (Tuesday)",
+            "time": "17:30:01 \u2600\ufe0f Dzie\u0144",
+            "amount": 3500.0,
+            "color": "#CD5C5C"
+        },
+        {
+            "date": "2025-11-25 (Tuesday)",
+            "time": "17:05:25 \u2600\ufe0f Dzie\u0144",
+            "amount": 3704.15,
+            "color": "black"
+        }
+    ]
+}
